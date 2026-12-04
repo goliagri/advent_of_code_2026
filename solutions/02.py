@@ -23,7 +23,6 @@ def get_travel_distance(program, pattern=['r','o','y','g','b','v']):
 
 def make_longest_travel_program(program, pattern=['r','o','y','g','b','v']):
     optimal_dest_order = list(pattern[0]) + pattern[1:][::-1]
-    print(optimal_dest_order)
     res = sorted(program, key=lambda x: optimal_dest_order.index(x))
     return res
 
