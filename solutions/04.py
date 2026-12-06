@@ -9,8 +9,6 @@ def get_min_instruction(barcode):
 
     def instruction_len_is_valid(n):
         for j in range(0,n):
-
-            #j_offset_idxs = [x for x in range(0, len(barcodes), j)]
             j_offset_charset = set(barcode[j::n]) - set(WILDCARD_CHAR)
             if len(j_offset_charset) > 1:
                 return False
