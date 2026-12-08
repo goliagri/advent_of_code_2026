@@ -66,7 +66,14 @@ def find_location(information, final_loc = 'SHOVEL'):
         raise Exception('Final location {} not found'.format(final_loc))
     return locations[final_loc]
                     
+def augment_information(information):
+    #need to handel special cases of reasoning from combinations of information including:
+    #  fixed point <-> midpoint <-> midpoint <-> .... <-> fixed point
+    #  fixed_point <-> midpoint <-> midpoint <-> .... displaced point from EITHER afformentioned fixed_point or midpoints
 
+    #ok steps, (1) identify midpoint chains, (2) displacement from midpoint pointing to displacemnt, (3) displacement from midpoint part of midpoint chain ... is this actually a seperate case??? 
+    
+    pass
 
 def parse_input(input_path):
     res = []
